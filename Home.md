@@ -1,1 +1,1 @@
-Welcome to the test2 wiki!
+ 拷贝到项目目录即可
